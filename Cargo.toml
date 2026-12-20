@@ -53,30 +53,30 @@ version = "0.9"
 [workspace.dependencies.rdw]
 package = "rdw4"
 git = "https://gitlab.gnome.org/theCapypara/rdw.git"
-rev = "ed5ab7eec2073667f17006b311138b0ceee53bf1"
+rev = "876b9d2edb529bd29a2833aba84e8b1ad73168b2"
 
 [workspace.dependencies.rdw-spice]
 package = "rdw4-spice"
 git = "https://gitlab.gnome.org/theCapypara/rdw.git"
-rev = "ed5ab7eec2073667f17006b311138b0ceee53bf1"
+rev = "876b9d2edb529bd29a2833aba84e8b1ad73168b2"
 default-features = false
 
 [workspace.dependencies.rdw-vnc]
 package = "rdw4-vnc"
 git = "https://gitlab.gnome.org/theCapypara/rdw.git"
-rev = "ed5ab7eec2073667f17006b311138b0ceee53bf1"
+rev = "876b9d2edb529bd29a2833aba84e8b1ad73168b2"
 default-features = false
 
 [workspace.dependencies.rdw-rdp]
 package = "rdw4-rdp"
 git = "https://gitlab.gnome.org/theCapypara/rdw.git"
-rev = "ed5ab7eec2073667f17006b311138b0ceee53bf1"
+rev = "876b9d2edb529bd29a2833aba84e8b1ad73168b2"
 default-features = false
 
 [workspace.dependencies.rdw-qemu]
 package = "rdw4-qemu"
 git = "https://gitlab.gnome.org/theCapypara/rdw.git"
-rev = "ed5ab7eec2073667f17006b311138b0ceee53bf1"
+rev = "876b9d2edb529bd29a2833aba84e8b1ad73168b2"
 default-features = false
 
 [workspace.dependencies.spice-gtk-usb-portal]

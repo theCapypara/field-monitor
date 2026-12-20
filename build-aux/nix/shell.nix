@@ -9,7 +9,6 @@
   gtk-vnc,
   spice-protocol,
   spice-glib,
-  libepoxy,
   llvmPackages_latest,
   glib,
   glibc,
@@ -66,7 +65,6 @@ let
     patched-gtk-vnc
     spice-protocol
     spice-glib
-    libepoxy
     libGL
     pixman
   ];
@@ -123,7 +121,6 @@ mkShell {
     patched-gtk-vnc
     spice-protocol
     spice-glib
-    libepoxy
     flatpak-builder
     python314
     libvirt

@@ -26,7 +26,6 @@
   gcr_4,
   gtk-vnc,
   usbredir,
-  libepoxy,
   libGL,
   openssl,
   pixman,
@@ -69,7 +68,6 @@ stdenv.mkDerivation rec {
     vte-gtk4
     gcr_4
     libadwaita
-    libepoxy
     libGL
     libvirt
     openssl
