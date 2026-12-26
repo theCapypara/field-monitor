@@ -1,0 +1,1492 @@
+# Azerbaijani translation for FieldMonitor.
+# Copyright (C) 2026 FieldMonitor's COPYRIGHT HOLDER
+# This file is distributed under the same license as the FieldMonitor package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: FieldMonitor main\n"
+"Report-Msgid-Bugs-To: https://github.com/theCapypara/field-monitor/issues\n"
+"POT-Creation-Date: 2026-11-01 14:20+0000\n"
+"PO-Revision-Date: 2026-12-26 19:39+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: connection/generic-group/src/credential_preferences.blp:5 connection/proxmox/src/credential_preferences.blp:5
+msgid "Credentials"
+msgstr "Kimlik məlumatları"
+
+#: connection/generic-group/src/credential_preferences.blp:10 connection/libvirt/src/qemu_preferences.blp:57 connection/proxmox/src/credential_preferences.blp:31 src/quick_connect/preferences.blp:9
+msgid "Username"
+msgstr "İstifadəçi adı"
+
+#: connection/generic-group/src/credential_preferences.blp:18 connection/proxmox/src/credential_preferences.blp:18 connection/proxmox/src/credential_preferences.blp:36 connection/proxmox/src/credential_preferences.rs:197 src/quick_connect/preferences.blp:14
+msgid "Password"
+msgstr "Şifrə"
+
+#: connection/generic-group/src/lib.rs:58
+msgid "Generic Connection Group"
+msgstr "Ümumi bağlantı qrupu"
+
+#: connection/generic-group/src/lib.rs:62
+msgid "Generic Connection Groups"
+msgstr "Ümumi bağlantı qrupları"
+
+#: connection/generic-group/src/lib.rs:66
+msgid "Add Generic Connection Group"
+msgstr "Ümumi bağlantı qrupu əlavə et"
+
+#: connection/generic-group/src/lib.rs:74
+msgid "Connection to one or more RDP, SPICE and VNC servers"
+msgstr "Bir və ya bir neçə RDP, SPICE və VNC serverinə bağlantı"
+
+#: connection/generic-group/src/lib.rs:148
+msgid "One or more fields contain invalid values."
+msgstr "Bir və ya bir neçə sahədə yararsız dəyər var."
+
+#: connection/generic-group/src/lib.rs:371
+msgid "Failed to load password."
+msgstr "Şifrəni yükləmək mümkün olmadı."
+
+#: connection/generic-group/src/preferences.blp:20
+msgid "Group Name"
+msgstr "Qrupun adı"
+
+#: connection/generic-group/src/preferences.blp:26
+msgid "Servers"
+msgstr "Serverlər"
+
+#: connection/generic-group/src/preferences.blp:32 connection/generic-group/src/preferences.rs:586
+msgid "Add Server"
+msgstr "Server əlavə et"
+
+#: connection/generic-group/src/preferences.rs:473
+msgid "No servers added yet."
+msgstr "Hələ server əlavə edilməyib."
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: connection/generic-group/src/preferences.rs:582 src/widget/update_connection_dialog.rs:102
+#, rust-format
+msgid "Edit “{title}”"
+msgstr "“{title}” redaktə et"
+
+#: connection/generic-group/src/preferences.rs:594
+msgid "Update"
+msgstr "Yenilə"
+
+#: connection/generic-group/src/preferences.rs:596 src/widget/add_connection_dialog.rs:133
+msgid "Add"
+msgstr "Əlavə et"
+
+#: connection/generic-group/src/preferences.rs:617
+msgid "Remove Server"
+msgstr "Serveri sil"
+
+#: connection/generic-group/src/server_preferences.blp:12
+msgid "Server Name"
+msgstr "Serverin adı"
+
+#: connection/generic-group/src/server_preferences.blp:17
+msgid "Server Type"
+msgstr "Serverin növü"
+
+#. Translators: Keyword in the metainfo.
+#: connection/generic-group/src/server_preferences.blp:22 connection/libvirt/src/connection/graphics.rs:261 data/de.capypara.FieldMonitor.metainfo.xml.in.in:26 lib/src/adapter/rdp.rs:53
+msgid "RDP"
+msgstr "RDP"
+
+#. Translators: Keyword in the metainfo.
+#: connection/generic-group/src/server_preferences.blp:23 connection/libvirt/src/connection/graphics.rs:258 connection/proxmox/src/api/node.rs:162 data/de.capypara.FieldMonitor.metainfo.xml.in.in:30 lib/src/adapter/spice.rs:216
+msgid "SPICE"
+msgstr "SPICE"
+
+#. Translators: Keyword in the metainfo.
+#: connection/generic-group/src/server_preferences.blp:24 connection/libvirt/src/connection/graphics.rs:264 connection/proxmox/src/api/node.rs:163 data/de.capypara.FieldMonitor.metainfo.xml.in.in:28 lib/src/adapter/vnc.rs:135
+msgid "VNC"
+msgstr "VNC"
+
+#: connection/generic-group/src/server_preferences.blp:32 connection/libvirt/src/qemu_preferences.blp:52 connection/proxmox/src/preferences.blp:21 src/widget/certificate_trust_dialog.rs:159
+msgid "Hostname"
+msgstr "Host adı"
+
+#: connection/generic-group/src/server_preferences.blp:37 connection/proxmox/src/preferences.blp:26
+msgid "Port"
+msgstr "Port"
+
+#: connection/libvirt/src/connection/adapter.rs:209
+msgid "No supported graphics endpoint available. Tip: If connected via SSH, make sure that the graphics adapter's listen type is set to 'address' and that the adapter is listening on all interfaces."
+msgstr "Dəstəklənən qrafika uc nöqtəsi yoxdur. Məsləhət: SSH ilə qoşulmusunuzsa, qrafika adapterinin dinləmə növünün “address” olduğunu və adapterin bütün interfeyslərdə dinlədiyini yoxlayın."
+
+#: connection/libvirt/src/connection/graphics.rs:255
+msgid "D-Bus"
+msgstr "D-Bus"
+
+#: connection/libvirt/src/connection/mod.rs:162
+msgid "(Unable to load server name)"
+msgstr "(Serverin adını yükləmək mümkün olmadı)"
+
+#: connection/libvirt/src/connection/mod.rs:216 connection/proxmox/src/api/node.rs:60 connection/proxmox/src/api/vm.rs:66 connection/proxmox/src/api/vm.rs:71
+msgid "Reboot"
+msgstr "Yenidən başlat"
+
+#: connection/libvirt/src/connection/mod.rs:217 connection/proxmox/src/api/node.rs:61 connection/proxmox/src/api/vm.rs:67 connection/proxmox/src/api/vm.rs:72
+msgid "Shutdown"
+msgstr "Söndür"
+
+#: connection/libvirt/src/connection/mod.rs:218 connection/proxmox/src/api/vm.rs:73
+msgid "Force Reset"
+msgstr "Məcburi sıfırla"
+
+#: connection/libvirt/src/connection/mod.rs:219 connection/proxmox/src/api/vm.rs:68 connection/proxmox/src/api/vm.rs:74
+msgid "Force Poweroff"
+msgstr "Məcburi söndür"
+
+#. TRANSLATORS: Verb
+#: connection/libvirt/src/connection/mod.rs:226 connection/proxmox/src/api/vm.rs:82
+msgid "Start"
+msgstr "Başlat"
+
+#: connection/libvirt/src/connection/mod.rs:257
+msgid "Reboot command successfully sent to domain."
+msgstr "Yenidən başlatma əmri domenə uğurla göndərildi."
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: connection/libvirt/src/connection/mod.rs:262
+#, rust-format
+msgid "Failed to send reboot command: {err}"
+msgstr "Yenidən başlatma əmrini göndərmək mümkün olmadı: {err}"
+
+#: connection/libvirt/src/connection/mod.rs:283
+msgid "Shutdown command successfully sent to domain."
+msgstr "Söndürmə əmri domenə uğurla göndərildi."
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: connection/libvirt/src/connection/mod.rs:288
+#, rust-format
+msgid "Failed to send shutdown command: {err}"
+msgstr "Söndürmə əmrini göndərmək mümkün olmadı: {err}"
+
+#: connection/libvirt/src/connection/mod.rs:309
+msgid "Domain successfully reset."
+msgstr "Domen uğurla sıfırlandı."
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: connection/libvirt/src/connection/mod.rs:314
+#, rust-format
+msgid "Failed to reset domain: {err}"
+msgstr "Domeni sıfırlamaq mümkün olmadı: {err}"
+
+#: connection/libvirt/src/connection/mod.rs:335
+msgid "Domain successfully shut down."
+msgstr "Domen uğurla söndürüldü."
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: connection/libvirt/src/connection/mod.rs:340
+#, rust-format
+msgid "Failed to send destroy command: {err}"
+msgstr "Məcburi söndürmə əmrini göndərmək mümkün olmadı: {err}"
+
+#: connection/libvirt/src/connection/mod.rs:366
+msgid "Domain successfully started."
+msgstr "Domen uğurla başladıldı."
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: connection/libvirt/src/connection/mod.rs:371
+#, rust-format
+msgid "Failed to send create command: {err}"
+msgstr "Başlatma əmrini göndərmək mümkün olmadı: {err}"
+
+#: connection/libvirt/src/connection/mod.rs:398
+msgid "Domain is not running."
+msgstr "Domen işləmir."
+
+#: connection/libvirt/src/connection/mod.rs:405
+msgid "Domain is already running."
+msgstr "Domen artıq işləyir."
+
+#: connection/libvirt/src/connection/mod.rs:414 connection/proxmox/src/api/mod.rs:84
+msgid "Internal error while trying to execute command."
+msgstr "Əmri icra etməyə çalışarkən daxili xəta."
+
+#: connection/libvirt/src/connection/mod.rs:442
+msgid "Serial Console"
+msgstr "Ardıcıl konsol"
+
+#: connection/libvirt/src/connection/qemu_dbus.rs:130
+msgid "Try enabling the 'p2p' option for the D-Bus graphics adapter."
+msgstr "D-Bus qrafika adapteri üçün “p2p” seçimini aktivləşdirməyə çalışın."
+
+#: connection/libvirt/src/connection/qemu_dbus.rs:143
+msgid "If you are connecting to a qemu:///system domain, you may not be able to connect via D-Bus unless you enable the 'p2p' option."
+msgstr "qemu:///system domeninə qoşulursunuzsa, “p2p” seçimini aktivləşdirməyincə D-Bus ilə qoşula bilməyəcəksiniz."
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: connection/libvirt/src/connection/qemu_dbus.rs:170
+#, rust-format
+msgid "Your user account does not have permission to connect to the bus.{group_hint}"
+msgstr "İstifadəçi hesabınızın şinə qoşulmaq icazəsi yoxdur.{group_hint}"
+
+#: connection/libvirt/src/connection/qemu_dbus.rs:194
+msgid "The following information may help you to troubleshoot the issue:"
+msgstr "Bu məlumat problemi həll etməyə kömək edə bilər:"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: connection/libvirt/src/connection/qemu_dbus.rs:206
+#, rust-format
+msgid "Failed to connect via D-Bus.{extra_info}"
+msgstr "D-Bus ilə qoşulmaq mümkün olmadı.{extra_info}"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: connection/libvirt/src/connection/qemu_dbus.rs:253
+#, rust-format
+msgid "Try adding your account to the '{group_name}' group."
+msgstr "Hesabınızı “{group_name}” qrupuna əlavə etməyə çalışın."
+
+#: connection/libvirt/src/hypervisor/qemu.rs:46 connection/libvirt/src/hypervisor/qemu.rs:50
+msgid "QEMU/KVM"
+msgstr "QEMU/KVM"
+
+#: connection/libvirt/src/hypervisor/qemu.rs:54
+msgid "Add QEMU/KVM Connection"
+msgstr "QEMU/KVM bağlantısı əlavə et"
+
+#: connection/libvirt/src/hypervisor/qemu.rs:62
+msgid "QEMU/KVM hypervisor connection via libvirt."
+msgstr "libvirt vasitəsilə QEMU/KVM hipervizor bağlantısı."
+
+#: connection/libvirt/src/qemu_preferences.blp:13 connection/proxmox/src/preferences.blp:12
+msgid "Connection Name"
+msgstr "Bağlantının adı"
+
+#: connection/libvirt/src/qemu_preferences.blp:19
+msgid "Session Type"
+msgstr "Seans növü"
+
+#: connection/libvirt/src/qemu_preferences.blp:22
+msgid "System Session"
+msgstr "Sistem seansı"
+
+#: connection/libvirt/src/qemu_preferences.blp:23
+msgid "This is the QEMU/KVM default."
+msgstr "Bu, QEMU/KVM-in standartıdır."
+
+#: connection/libvirt/src/qemu_preferences.blp:33
+msgid "User Session"
+msgstr "İstifadəçi seansı"
+
+#: connection/libvirt/src/qemu_preferences.blp:44
+msgid "Remote Connection"
+msgstr "Uzaq bağlantı"
+
+#: connection/libvirt/src/qemu_preferences.blp:47
+msgid "Connect via SSH"
+msgstr "SSH ilə qoşul"
+
+#: connection/proxmox/src/api/connection.rs:60
+msgid "Unable to build a valid URL to connect to. Check your settings."
+msgstr "Qoşulmaq üçün yararlı URL qurmaq mümkün olmadı. Tənzimləmələrinizi yoxlayın."
+
+#: connection/proxmox/src/api/connection.rs:72
+msgid "Failed to retrieve API Key or Password from secrets service."
+msgstr "API açarını və ya şifrəni sirlər xidmətindən almaq mümkün olmadı."
+
+#: connection/proxmox/src/api/node.rs:100
+msgid "Reboot command successfully sent to server."
+msgstr "Yenidən başlatma əmri serverə uğurla göndərildi."
+
+#: connection/proxmox/src/api/node.rs:103 connection/proxmox/src/api/vm.rs:135
+msgid "Failed to send reboot command."
+msgstr "Yenidən başlatma əmrini göndərmək mümkün olmadı."
+
+#: connection/proxmox/src/api/node.rs:125
+msgid "Shutdown command successfully sent to server."
+msgstr "Söndürmə əmri serverə uğurla göndərildi."
+
+#: connection/proxmox/src/api/node.rs:128 connection/proxmox/src/api/vm.rs:168
+msgid "Failed to send shutdown command."
+msgstr "Söndürmə əmrini göndərmək mümkün olmadı."
+
+#: connection/proxmox/src/api/node.rs:164
+msgid "Console"
+msgstr "Konsol"
+
+#. Translators: Keyword in the metainfo.
+#: connection/proxmox/src/api/provider.rs:48 connection/proxmox/src/api/provider.rs:52 data/de.capypara.FieldMonitor.metainfo.xml.in.in:38
+msgid "Proxmox"
+msgstr "Proxmox"
+
+#: connection/proxmox/src/api/provider.rs:56
+msgid "Add Proxmox Connection"
+msgstr "Proxmox bağlantısı əlavə et"
+
+#: connection/proxmox/src/api/provider.rs:64
+msgid "Proxmox Virtual Environment hypervisor connection"
+msgstr "Proxmox Virtual Environment hipervizor bağlantısı"
+
+#: connection/proxmox/src/api/vm.rs:132
+msgid "Reboot command successfully sent to VM."
+msgstr "Yenidən başlatma əmri VM-ə uğurla göndərildi."
+
+#: connection/proxmox/src/api/vm.rs:165
+msgid "Shutdown command successfully sent to VM."
+msgstr "Söndürmə əmri VM-ə uğurla göndərildi."
+
+#: connection/proxmox/src/api/vm.rs:197
+msgid "VM was successfully reset."
+msgstr "VM uğurla sıfırlandı."
+
+#: connection/proxmox/src/api/vm.rs:200
+msgid "Failed to send reset command."
+msgstr "Sıfırlama əmrini göndərmək mümkün olmadı."
+
+#: connection/proxmox/src/api/vm.rs:230
+msgid "VM is now stopping."
+msgstr "VM dayandırılır."
+
+#: connection/proxmox/src/api/vm.rs:233
+msgid "Failed to send stop command."
+msgstr "Dayandırma əmrini göndərmək mümkün olmadı."
+
+#: connection/proxmox/src/api/vm.rs:263
+msgid "VM is now starting."
+msgstr "VM başladılır."
+
+#: connection/proxmox/src/api/vm.rs:266
+msgid "Failed to send start command."
+msgstr "Başlatma əmrini göndərmək mümkün olmadı."
+
+#: connection/proxmox/src/credential_preferences.blp:10
+msgid "The Proxmox user needs at least the permissions <tt>VM.Console</tt>, <tt>VM.Audit</tt> and <tt>VM.PowerMgmt</tt>."
+msgstr "Proxmox istifadəçisinin ən azı <tt>VM.Console</tt>, <tt>VM.Audit</tt> və <tt>VM.PowerMgmt</tt> icazələri olmalıdır."
+
+#: connection/proxmox/src/credential_preferences.blp:13
+msgid "Authentication Mode"
+msgstr "Kimlik doğrulama rejimi"
+
+#: connection/proxmox/src/credential_preferences.blp:19 connection/proxmox/src/credential_preferences.rs:195
+msgid "API Key"
+msgstr "API açarı"
+
+#: connection/proxmox/src/credential_preferences.blp:26
+msgid "Token ID"
+msgstr "Token ID-si"
+
+#: connection/proxmox/src/preferences.blp:18
+msgid "Connection"
+msgstr "Bağlantı"
+
+#: connection/proxmox/src/preferences.blp:33
+msgid "Trust Any SSL Certificate"
+msgstr "İstənilən SSL sertifikatına etibar et"
+
+#: connection/proxmox/src/preferences.blp:34
+msgid "Allows connecting to servers with self-signed and otherwise invalid SSL certificates. Be careful, as this is a potential security risk."
+msgstr "Öz-özünə imzalanmış və ya başqa səbəbdən yararsız SSL sertifikatı olan serverlərə qoşulmağa imkan verir. Ehtiyatlı olun, bu, təhlükəsizlik riski ola bilər."
+
+#. Translators: The name of the application.
+#: data/de.capypara.FieldMonitor.desktop.in.in:2 data/de.capypara.FieldMonitor.metainfo.xml.in.in:7 src/widget/window.blp:9 src/widget/window.blp:61 src/widget/window.blp:67 src/widget/window.blp:116 src/widget/window.blp:218 src/widget/window.blp:235 src/widget/window.rs:405
+msgid "Field Monitor"
+msgstr "Field Monitor"
+
+#: data/de.capypara.FieldMonitor.desktop.in.in:3
+msgid "Remote Desktop Viewer"
+msgstr "Uzaq iş masası baxıcısı"
+
+#. Translators: The summary of the application in the metainfo.
+#: data/de.capypara.FieldMonitor.desktop.in.in:4 data/de.capypara.FieldMonitor.metainfo.xml.in.in:9
+msgid "Access VMs and external screens"
+msgstr "VM-lərə və xarici ekranlara qoşulun"
+
+#. Translators: The keywords from the desktop file.
+#: data/de.capypara.FieldMonitor.desktop.in.in:12
+msgid "proxmox;vnc;spice;rdp;kvm;qemu;"
+msgstr "uzaq;virtual;proxmox;vnc;spice;rdp;kvm;qemu;"
+
+#: data/de.capypara.FieldMonitor.desktop.in.in:17
+msgid "New Window"
+msgstr "Yeni pəncərə"
+
+#. Translators: Keyword in the metainfo.
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:24
+msgid "remote desktop"
+msgstr "uzaq iş masası"
+
+#. Translators: Keyword in the metainfo.
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:32
+msgid "KVM"
+msgstr "KVM"
+
+#. Translators: Keyword in the metainfo.
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:34
+msgid "QEMU"
+msgstr "QEMU"
+
+#. Translators: Keyword in the metainfo.
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:36
+msgid "libvirt"
+msgstr "libvirt"
+
+#. Translators: Keyword in the metainfo.
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:40
+msgid "GNOME"
+msgstr "GNOME"
+
+#. Translators: Part of the description of the application in the metainfo.
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:49
+msgid "Field Monitor is a remote-desktop client designed for the GNOME platform."
+msgstr "Field Monitor GNOME platforması üçün hazırlanmış uzaq iş masası müştərisidir."
+
+#. Translators: Part of the description of the application in the metainfo.
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:53
+msgid "It is focused on connecting to virtual machines, but can connect to any server supporting the RDP, SPICE or VNC protocols."
+msgstr "O, virtual maşınlara qoşulmağa yönəlib, amma RDP, SPICE və ya VNC protokollarını dəstəkləyən istənilən serverə də qoşula bilir."
+
+#. Translators: Part of the description of the application in the metainfo.
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:58
+msgid "It has support for directly connecting to VMs of the following hypervisors:"
+msgstr "O, bu hipervizorların VM-lərinə birbaşa qoşulmağı dəstəkləyir:"
+
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:62
+msgid "Proxmox Virtual Environment"
+msgstr "Proxmox Virtual Environment"
+
+#. Translators: Part of the description of the application in the metainfo.
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:64
+msgid "QEMU/KVM via libvirt"
+msgstr "libvirt vasitəsilə QEMU/KVM"
+
+#. Translators: Part of the description of the application in the metainfo.
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:67
+msgid "For supported VM hypervisors, Field Monitor also offers options to manage the basic power state of VMs, such as starting, stopping, rebooting, etc."
+msgstr "Field Monitor dəstəklənən VM hipervizorlarında VM-ləri başlatmaq, dayandırmaq, yenidən başlatmaq və s. kimi əsas enerji vəziyyətini idarə etməyə də imkan verir."
+
+#. Translators: Part of the description of the application in the metainfo.
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:72
+msgid "Additionally, Field Monitor supports opening RDP and Virt-Viewer connection files and quickly connecting to RDP, SPICE or VNC servers via URI."
+msgstr "Bundan başqa, Field Monitor RDP və Virt-Viewer bağlantı fayllarını açmağı, həmçinin RDP, SPICE və ya VNC serverlərinə URI ilə sürətli qoşulmağı dəstəkləyir."
+
+#. Translators: Caption of the first screenshot in the metainfo
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:204
+msgid "Screen of a connected graphical display"
+msgstr "Qoşulmuş qrafik ekranın görünüşü"
+
+#. Translators: Caption of the second screenshot in the metainfo
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:214
+msgid "Welcome screen"
+msgstr "Qarşılama ekranı"
+
+#. Translators: Caption of the third screenshot in the metainfo
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:221
+msgid "A list of servers in a Proxmox cluster to connect to"
+msgstr "Proxmox klasterində qoşulmaq üçün serverlərin siyahısı"
+
+#. Translators: Caption of the 4th screenshot in the metainfo
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:231
+msgid "Screen of a connected console"
+msgstr "Qoşulmuş konsolun görünüşü"
+
+#. Translators: Caption of the 5th screenshot in the metainfo
+#: data/de.capypara.FieldMonitor.metainfo.xml.in.in:241
+msgid "Adding a new Proxmox Virtual Environment hypervisor connection"
+msgstr "Yeni Proxmox Virtual Environment hipervizor bağlantısının əlavə edilməsi"
+
+#: data/de.capypara.FieldMonitor.mime.rdp.xml.in:5
+msgid "Remote Desktop file"
+msgstr "Uzaq iş masası faylı"
+
+#: data/de.capypara.FieldMonitor.mime.virt-viewer.xml.in:5
+msgid "Virt-Viewer connection file"
+msgstr "Virt-Viewer bağlantı faylı"
+
+#: lib/src/adapter/usbredir/error.rs:35
+msgid "The device can not be attached to the connection"
+msgstr "Cihaz bağlantıya qoşula bilmir"
+
+#: lib/src/adapter/usbredir/error.rs:38
+msgid "The device was already attached to the connection"
+msgstr "Cihaz artıq bağlantıya qoşulub"
+
+#: lib/src/adapter/usbredir/portal.rs:254
+#, rust-format
+msgid "Failed to communicate with the system portal: {details}"
+msgstr "Sistem portalı ilə əlaqə qurmaq mümkün olmadı: {details}"
+
+#: lib/src/adapter/usbredir/portal.rs:258
+#, rust-format
+msgid "USB portal request failed: {details}"
+msgstr "USB portal sorğusu uğursuz oldu: {details}"
+
+#: lib/src/adapter/usbredir/portal.rs:262
+#, rust-format
+msgid "USB redirection initialization failed: {details}"
+msgstr "USB yönləndirməsini işə hazırlamaq mümkün olmadı: {details}"
+
+#: lib/src/adapter/usbredir/qemu_dbus/mod.rs:258 lib/src/adapter/usbredir/spice.rs:132
+msgid "Failed to attach the USB device"
+msgstr "USB cihazını qoşmaq mümkün olmadı"
+
+#: lib/src/cert_security.rs:134
+msgid "Server certificate verification failed"
+msgstr "Server sertifikatını yoxlamaq mümkün olmadı"
+
+#: lib/src/connection/instance.rs:191
+msgid "Unknown error"
+msgstr "Naməlum xəta"
+
+#: lib/src/connection/types.rs:49
+msgid "Authentication failed"
+msgstr "Kimlik doğrulaması uğursuz oldu"
+
+#: lib/src/connection/types.rs:50
+msgid "General Error"
+msgstr "Ümumi xəta"
+
+#: lib/src/gtk/save_credentials_button.blp:23
+msgid "Save and remember"
+msgstr "Saxla və yadda saxla"
+
+#: lib/src/gtk/save_credentials_button.blp:29
+msgid "Ask for this every time"
+msgstr "Bunu hər dəfə soruş"
+
+#: lib/src/lib.rs:43
+msgid "The connection configuration is invalid"
+msgstr "Bağlantı konfiqurasiyası yararsızdır"
+
+#: src/application.rs:131
+msgid "Open the app with a new window"
+msgstr "Tətbiqi yeni pəncərə ilə aç"
+
+#. Translators: Add yourself here. Format: YOUR NAME <YOUR@EMAIL.TLD>
+#: src/application.rs:584
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>, 2026"
+
+#: src/application.rs:603 src/connection_loader.rs:437 src/widget/add_connection_dialog.rs:210 src/widget/authenticate_connection_dialog.rs:170 src/widget/certificate_details_window.rs:235 src/widget/quick_connect_dialog.rs:101 src/widget/quick_connect_dialog.rs:161 src/widget/update_connection_dialog.rs:180 src/widget/usb_redir/settings.rs:214 src/widget/usb_redir/settings_dialog.rs:387 src/widget/usb_redir/settings_dialog.rs:403
+msgid "OK"
+msgstr "OK"
+
+#: src/application.rs:645
+msgid "Connection successfully added."
+msgstr "Bağlantı uğurla əlavə edildi."
+
+#: src/application.rs:700
+msgid "Connection successfully updated."
+msgstr "Bağlantı uğurla yeniləndi."
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: src/application.rs:738
+#, rust-format
+msgid "Permanently Remove “{title}”?"
+msgstr "“{title}” həmişəlik silinsin?"
+
+#: src/application.rs:742 src/widget/window.rs:339
+msgid "No"
+msgstr "Xeyr"
+
+#: src/application.rs:743 src/widget/window.rs:340
+msgid "Yes"
+msgstr "Bəli"
+
+#: src/application.rs:748
+msgid "Connection successfully removed."
+msgstr "Bağlantı uğurla silindi."
+
+#: src/application.rs:809
+msgid "Authentication successfully updated"
+msgstr "Kimlik doğrulaması uğurla yeniləndi"
+
+#: src/connection_loader.rs:83 src/connection_loader.rs:93
+msgid "Connection not found."
+msgstr "Bağlantı tapılmadı."
+
+#: src/connection_loader.rs:193 src/connection_loader.rs:204
+msgid "Server not found."
+msgstr "Server tapılmadı."
+
+#: src/connection_loader.rs:246 src/connection_loader.rs:364
+msgid "Failed to load or connect to server"
+msgstr "Serveri yükləmək və ya ona qoşulmaq mümkün olmadı"
+
+#: src/quick_connect/mod.rs:118
+msgid "Untitled Server"
+msgstr "Adsız server"
+
+#: src/quick_connect/mod.rs:197 src/widget/quick_connect_dialog.blp:6 src/widget/window.blp:95 src/widget/window.blp:204
+msgid "Quick Connect"
+msgstr "Sürətli qoşulma"
+
+#: src/quick_connect/mod.rs:320
+msgid "via Quick Connect"
+msgstr "sürətli qoşulma ilə"
+
+#: src/quick_connect/rdp.rs:78
+msgid "Failed to read file"
+msgstr "Faylı oxumaq mümkün olmadı"
+
+#: src/quick_connect/rdp.rs:169
+msgid "Invalid RDP parameters"
+msgstr "Yararsız RDP parametrləri"
+
+#: src/quick_connect/spice.rs:208
+msgid "Invalid SPICE URI"
+msgstr "Yararsız SPICE URI-si"
+
+#: src/quick_connect/util.rs:58 src/quick_connect/util.rs:63
+msgid "Invalid port in URI"
+msgstr "URI-də port yararsızdır"
+
+#: src/quick_connect/vnc.rs:111
+msgid "Invalid VNC URI"
+msgstr "Yararsız VNC URI-si"
+
+#: src/remote_server_info.rs:47
+msgid "Field Monitor does not support this URI scheme"
+msgstr "Field Monitor bu URI sxemini dəstəkləmir"
+
+#: src/remote_server_info.rs:61
+msgid "Unable to detect supported file format"
+msgstr "Dəstəklənən fayl formatını aşkarlamaq mümkün olmadı"
+
+#: src/remote_server_info.rs:69
+msgid "Field Monitor was unable to read the file"
+msgstr "Field Monitor faylı oxuya bilmədi"
+
+#: src/secrets.rs:91
+msgid "A secret value used by Field Monitor"
+msgstr "Field Monitor tərəfindən istifadə olunan gizli dəyər"
+
+#: src/shortcuts-dialog.blp:6
+msgctxt "shortcut window"
+msgid "Window"
+msgstr "Pəncərə"
+
+#: src/shortcuts-dialog.blp:9
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "Pəncərəni bağla"
+
+#: src/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
+msgid "New Window"
+msgstr "Yeni pəncərə"
+
+#: src/shortcuts-dialog.blp:19
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Menyunu aç"
+
+#: src/shortcuts-dialog.blp:24
+msgctxt "shortcut window"
+msgid "Toggle Fullscreen"
+msgstr "Tam ekranı aç/bağla"
+
+#: src/shortcuts-dialog.blp:30
+msgctxt "shortcut window"
+msgid "Connection"
+msgstr "Bağlantı"
+
+#: src/shortcuts-dialog.blp:33
+msgctxt "shortcut window"
+msgid "Close Connection"
+msgstr "Bağlantını bağla"
+
+#: src/shortcuts-dialog.blp:39
+msgctxt "shortcut window"
+msgid "Terminal"
+msgstr "Terminal"
+
+#: src/shortcuts-dialog.blp:42
+msgctxt "shortcut window"
+msgid "Copy"
+msgstr "Kopyala"
+
+#: src/shortcuts-dialog.blp:47
+msgctxt "shortcut window"
+msgid "Paste"
+msgstr "Yapışdır"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Select All"
+msgstr "Hamısını seç"
+
+#: src/shortcuts-dialog.blp:57
+msgctxt "shortcut window"
+msgid "Zoom In"
+msgstr "Yaxınlaşdır"
+
+#: src/shortcuts-dialog.blp:62
+msgctxt "shortcut window"
+msgid "Zoom Out"
+msgstr "Uzaqlaşdır"
+
+#: src/shortcuts-dialog.blp:67
+msgctxt "shortcut window"
+msgid "Reset Zoom"
+msgstr "Miqyası sıfırla"
+
+#: src/shortcuts-dialog.blp:73
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Ümumi"
+
+#: src/shortcuts-dialog.blp:76
+msgctxt "shortcut window"
+msgid "Preferences"
+msgstr "Seçimlər"
+
+#: src/shortcuts-dialog.blp:81
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Qısayolları göstər"
+
+#: src/shortcuts-dialog.blp:86
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çıx"
+
+#: src/widget/add_connection_dialog.blp:11 src/widget/window.blp:266
+msgid "Add New Connection"
+msgstr "Yeni bağlantı əlavə et"
+
+#: src/widget/add_connection_dialog.rs:203 src/widget/authenticate_connection_dialog.rs:163 src/widget/update_connection_dialog.rs:173
+msgid "Failed to save connection"
+msgstr "Bağlantını saxlamaq mümkün olmadı"
+
+#: src/widget/add_connection_dialog.rs:206 src/widget/authenticate_connection_dialog.rs:166 src/widget/update_connection_dialog.rs:176
+msgid "An error occurred while trying to save the connection"
+msgstr "Bağlantını saxlamağa çalışarkən xəta baş verdi"
+
+#: src/widget/app_status.blp:30
+msgid "Field Monitor is starting..."
+msgstr "Field Monitor başladılır…"
+
+#: src/widget/app_status.blp:50
+msgid "Failed to Initialize"
+msgstr "İşə hazırlamaq mümkün olmadı"
+
+#: src/widget/app_status.blp:51
+msgid "Field Monitor could not start, because it could not connect to your system's secret service for accessing passwords."
+msgstr "Field Monitor şifrələrə giriş üçün sisteminizin sirlər xidmətinə qoşula bilmədiyi üçün başlaya bilmədi."
+
+#: src/widget/app_status.blp:56 src/widget/app_status.blp:84
+msgid "Quit"
+msgstr "Çıx"
+
+#: src/widget/app_status.blp:78
+msgid "Failed to Initialize - Secrets Invalid"
+msgstr "İşə hazırlamaq mümkün olmadı – sirlər yararsızdır"
+
+#: src/widget/app_status.blp:79
+msgid ""
+"Field Monitor could not start, because the secrets backend reports that the system secrets are invalid or corrupted.\n"
+"\n"
+"This can happen if you moved your HOME directory to another system.\n"
+"\n"
+"You may be able to resolve this with <a href='https://github.com/theCapypara/field-monitor/issues/18#issuecomment-2763807003'>oo7-cli</a>."
+msgstr ""
+"Field Monitor başlaya bilmədi, çünki sirlər arxa ucu sistem sirlərinin yararsız və ya zədələnmiş olduğunu bildirir.\n"
+"\n"
+"Bu, HOME kataloqunuzu başqa sistemə köçürəndə baş verə bilər.\n"
+"\n"
+"Bunu <a href='https://github.com/theCapypara/field-monitor/issues/18#issuecomment-2763807003'>oo7-cli</a> ilə həll edə bilərsiniz."
+
+#: src/widget/authenticate_connection_dialog.blp:6 src/widget/connection_list/info_page.blp:74 src/widget/connection_list/info_page.rs:273
+msgid "Authentication required"
+msgstr "Kimlik doğrulaması tələb olunur"
+
+#: src/widget/authenticate_connection_dialog.blp:19
+msgid "Apply"
+msgstr "Tətbiq et"
+
+#: src/widget/authenticate_connection_dialog.rs:105
+msgid "This connection needs additional authentication to proceed."
+msgstr "Bu bağlantının davam etməsi üçün əlavə kimlik doğrulaması lazımdır."
+
+#: src/widget/certificate_details_window.blp:5
+msgid "Certificate Viewer"
+msgstr "Sertifikat baxıcısı"
+
+#: src/widget/certificate_details_window.blp:23
+msgid "Export"
+msgstr "İxrac et"
+
+#: src/widget/certificate_details_window.blp:32 src/widget/close_warning_dialog.rs:72 src/widget/connection_view/server_screen.blp:140
+msgid "Close"
+msgstr "Bağla"
+
+#: src/widget/certificate_details_window.rs:160
+msgid "PEM Certificate"
+msgstr "PEM sertifikatı"
+
+#: src/widget/certificate_details_window.rs:165
+msgid "DER Certificate"
+msgstr "DER sertifikatı"
+
+#: src/widget/certificate_details_window.rs:171
+msgid "Export Certificate..."
+msgstr "Sertifikatı ixrac et…"
+
+#: src/widget/certificate_details_window.rs:230
+msgid "Failed to save"
+msgstr "Saxlamaq mümkün olmadı"
+
+#: src/widget/certificate_details_window.rs:232
+msgid "Field Monitor was unable to save the provided file."
+msgstr "Field Monitor verilmiş faylı saxlaya bilmədi."
+
+#: src/widget/certificate_trust_dialog.rs:136
+msgid "Trust this server?"
+msgstr "Bu serverə etibar edilsin?"
+
+#: src/widget/certificate_trust_dialog.rs:139
+msgid "Do you trust this certificate and want to establish a connection?"
+msgstr "Bu sertifikata etibar edib bağlantı qurmaq istəyirsiniz?"
+
+#: src/widget/certificate_trust_dialog.rs:167
+msgid "Fingerprint"
+msgstr "Barmaq izi"
+
+#: src/widget/certificate_trust_dialog.rs:177
+msgid "Show Certificate"
+msgstr "Sertifikatı göstər"
+
+#: src/widget/certificate_trust_dialog.rs:197
+msgid "This certificate is the certificate authority (CA) issuing the connection certificate."
+msgstr "Bu sertifikat bağlantı sertifikatını verən sertifikat mərkəzidir (CA)."
+
+#: src/widget/certificate_trust_dialog.rs:202
+msgid "Info"
+msgstr "Məlumat"
+
+#: src/widget/certificate_trust_dialog.rs:207
+msgid "After you choose to trust the CA, Field Monitor will confirm that the connection is established using a certificate issued by the CA. If not, Field Monitor will refuse the connection."
+msgstr "CA-ya etibar etməyi seçəndən sonra Field Monitor bağlantının həmin CA-nın verdiyi sertifikatla qurulduğunu yoxlayacaq. Belə deyilsə, Field Monitor bağlantını rədd edəcək."
+
+#: src/widget/certificate_trust_dialog.rs:229
+#, rust-format
+msgid "If you choose to trust this certificate, your choice will be remembered for future connections to <tt>{host}</tt>."
+msgstr "Bu sertifikata etibar etməyi seçsəniz, seçiminiz <tt>{host}</tt> ilə gələcək bağlantılar üçün yadda saxlanılacaq."
+
+#: src/widget/certificate_trust_dialog.rs:239 src/widget/close_warning_dialog.rs:71
+msgid "Cancel"
+msgstr "İmtina et"
+
+#: src/widget/certificate_trust_dialog.rs:240
+msgid "Trust Certificate"
+msgstr "Sertifikata etibar et"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is
+#. a variable name.
+#: src/widget/close_warning_dialog.rs:62
+#, rust-format
+msgid "This window is still connected to “{label}”. Closing it will disconnect from the server."
+msgstr "Bu pəncərə hələ “{label}” ilə bağlıdır. Onu bağlasanız, serverlə bağlantı kəsiləcək."
+
+#: src/widget/close_warning_dialog.rs:67
+msgid "Close Window?"
+msgstr "Pəncərə bağlansın?"
+
+#: src/widget/connection_list/connection_list_navbar.blp:12
+msgid "Connections"
+msgstr "Bağlantılar"
+
+#: src/widget/connection_list/connection_list_navbar.blp:13
+msgid "List of configured connections."
+msgstr "Qurulmuş bağlantıların siyahısı."
+
+#: src/widget/connection_list/connection_list_navbar.blp:33 src/widget/connection_list/info_page.blp:17 src/widget/connection_list/info_page.blp:21
+msgid "Edit Connection"
+msgstr "Bağlantını redaktə et"
+
+#: src/widget/connection_list/connection_list_navbar.blp:38 src/widget/update_connection_dialog.blp:19 src/widget/update_connection_dialog.blp:23
+msgid "Remove Connection"
+msgstr "Bağlantını sil"
+
+#: src/widget/connection_list/info_page.blp:65 src/widget/connection_list/info_page.rs:257
+msgid "Failed to load connection"
+msgstr "Bağlantını yükləmək mümkün olmadı"
+
+#: src/widget/connection_list/info_page.blp:75
+msgid "This connection requires additional authentication."
+msgstr "Bu bağlantı əlavə kimlik doğrulaması tələb edir."
+
+#: src/widget/connection_list/info_page.blp:78
+msgid "Authenticate"
+msgstr "Kimliyi doğrula"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: src/widget/connection_list/info_page.rs:138
+#, rust-format
+msgid "Loading connection: {title}"
+msgstr "Bağlantı yüklənir: {title}"
+
+#: src/widget/connection_list/info_page.rs:192
+msgid "No servers available"
+msgstr "Əlçatan server yoxdur"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: src/widget/connection_list/info_page.rs:233
+#, rust-format
+msgid "Loaded connection: {title}"
+msgstr "Bağlantı yükləndi: {title}"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is
+#. a variable name.
+#: src/widget/connection_list/info_page.rs:262
+#, rust-format
+msgid "Failed to load connection: {detail}"
+msgstr "Bağlantını yükləmək mümkün olmadı: {detail}"
+
+#. TODO: Getting the server name here isn't really easy...
+#: src/widget/connection_list/server_actions.rs:124 src/widget/update_connection_dialog.rs:97
+msgid "Edit Server"
+msgstr "Serveri redaktə et"
+
+#: src/widget/connection_list/server_actions.rs:226
+msgid "Actions"
+msgstr "Gedişatlar"
+
+#: src/widget/connection_list/server_actions.rs:324 src/widget/quick_connect_dialog.blp:40 src/widget/usb_redir/settings_dialog.rs:206
+msgid "Connect"
+msgstr "Qoşul"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: src/widget/connection_list/server_actions.rs:343
+#, rust-format
+msgid "Connect via {adapter}"
+msgstr "{adapter} ilə qoşul"
+
+#: src/widget/connection_view/server_screen.blp:30 src/widget/connection_view/server_screen.blp:34 src/widget/window.blp:123 src/widget/window.blp:127
+msgid "Toggle Fullscreen"
+msgstr "Tam ekranı aç/bağla"
+
+#: src/widget/connection_view/server_screen.blp:45 src/widget/window.blp:135
+msgid "Menu"
+msgstr "Menyu"
+
+#: src/widget/connection_view/server_screen.blp:48
+msgid "Connection menu"
+msgstr "Bağlantı menyusu"
+
+#: src/widget/connection_view/server_screen.blp:58 src/widget/connection_view/server_screen.blp:61 src/widget/usb_redir/settings_dialog.blp:7 src/widget/usb_redir/settings_dialog.blp:13 src/widget/usb_redir/settings_dialog.rs:399
+msgid "USB Devices"
+msgstr "USB cihazları"
+
+#: src/widget/connection_view/server_screen.blp:76 src/widget/connection_view/server_screen.blp:79
+msgid "Open Monitor in New Window"
+msgstr "Monitoru yeni pəncərədə aç"
+
+#: src/widget/connection_view/server_screen.blp:119
+msgid "Connecting..."
+msgstr "Qoşulur…"
+
+#: src/widget/connection_view/server_screen.blp:150
+msgid "Reconnect"
+msgstr "Yenidən qoşul"
+
+#: src/widget/connection_view/server_screen.blp:157
+msgid "Show Output"
+msgstr "Çıxışı göstər"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: src/widget/connection_view/server_screen.rs:465
+#, rust-format
+msgid "Connecting to {title}"
+msgstr "{title} ilə bağlantı qurulur"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: src/widget/connection_view/server_screen.rs:792
+#, rust-format
+msgid "Connected to {title}"
+msgstr "{title} ilə bağlantı quruldu"
+
+#: src/widget/connection_view/server_screen.rs:972
+msgid "Disconnected"
+msgstr "Bağlantı kəsildi"
+
+#: src/widget/connection_view/server_screen.rs:974
+msgid "The connection to the server was closed."
+msgstr "Serverlə bağlantı bağlandı."
+
+#. Translators: Do NOT translate the content between '{' and '}', this is
+#. a variable name.
+#: src/widget/connection_view/server_screen.rs:979
+#, rust-format
+msgid "Disconnected from {title}"
+msgstr "{title} ilə bağlantı kəsildi"
+
+#: src/widget/connection_view/server_screen.rs:1023
+msgid "Connection Failed"
+msgstr "Bağlantı uğursuz oldu"
+
+#: src/widget/connection_view/server_screen.rs:1024
+msgid "The connection was closed due to an error."
+msgstr "Bağlantı xəta səbəbindən bağlandı."
+
+#: src/widget/connection_view/server_screen.rs:1031
+msgid "Connection failed"
+msgstr "Bağlantı uğursuz oldu"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is
+#. a variable name.
+#: src/widget/connection_view/server_screen.rs:1035
+#, rust-format
+msgid "Connection failed: {detail}"
+msgstr "Bağlantı uğursuz oldu: {detail}"
+
+#: src/widget/connection_view/server_screen.rs:1197
+msgid "_Dynamic Resize"
+msgstr "_Dinamik ölçü"
+
+#: src/widget/connection_view/server_screen.rs:1201
+msgid "_Scale to Window"
+msgstr "_Pəncərəyə uyğun miqyasla"
+
+#: src/widget/connection_view/server_screen.rs:1211
+msgid "_Resize Window to Screen"
+msgstr "Pəncərəni ekranın _ölçüsünə gətir"
+
+#: src/widget/connection_view/server_screen.rs:1215
+msgid "Send _Keys"
+msgstr "_Düymələri göndər"
+
+#: src/widget/connection_view/server_screen.rs:1219
+msgid "Ctrl+Alt L"
+msgstr "Ctrl+Alt L"
+
+#: src/widget/connection_view/server_screen.rs:1223
+msgid "Ctrl+Alt+Backspace"
+msgstr "Ctrl+Alt+Backspace"
+
+#: src/widget/connection_view/server_screen.rs:1227
+msgid "Ctrl+Alt+Delete"
+msgstr "Ctrl+Alt+Delete"
+
+#: src/widget/connection_view/server_screen.rs:1233
+msgid "Ctrl+Alt+F1"
+msgstr "Ctrl+Alt+F1"
+
+#: src/widget/connection_view/server_screen.rs:1237
+msgid "Ctrl+Alt+F2"
+msgstr "Ctrl+Alt+F2"
+
+#: src/widget/connection_view/server_screen.rs:1241
+msgid "Ctrl+Alt+F3"
+msgstr "Ctrl+Alt+F3"
+
+#: src/widget/connection_view/server_screen.rs:1245
+msgid "Ctrl+Alt+F4"
+msgstr "Ctrl+Alt+F4"
+
+#: src/widget/connection_view/server_screen.rs:1249
+msgid "Ctrl+Alt+F5"
+msgstr "Ctrl+Alt+F5"
+
+#: src/widget/connection_view/server_screen.rs:1253
+msgid "Ctrl+Alt+F6"
+msgstr "Ctrl+Alt+F6"
+
+#: src/widget/connection_view/server_screen.rs:1257
+msgid "Ctrl+Alt+F7"
+msgstr "Ctrl+Alt+F7"
+
+#: src/widget/connection_view/server_screen.rs:1261
+msgid "Ctrl+Alt+F8"
+msgstr "Ctrl+Alt+F8"
+
+#: src/widget/connection_view/server_screen.rs:1265
+msgid "Ctrl+Alt+F9"
+msgstr "Ctrl+Alt+F9"
+
+#: src/widget/connection_view/server_screen.rs:1269
+msgid "Ctrl+Alt+F10"
+msgstr "Ctrl+Alt+F10"
+
+#: src/widget/connection_view/server_screen.rs:1273
+msgid "Ctrl+Alt+F11"
+msgstr "Ctrl+Alt+F11"
+
+#: src/widget/connection_view/server_screen.rs:1277
+msgid "Ctrl+Alt+F12"
+msgstr "Ctrl+Alt+F12"
+
+#: src/widget/connection_view/server_screen.rs:1283
+msgid "Print"
+msgstr "Çap et"
+
+#: src/widget/connection_view/server_screen.rs:1294
+msgid "_Zoom"
+msgstr "_Miqyas"
+
+#: src/widget/connection_view/server_screen.rs:1317
+msgid "Server _Actions"
+msgstr "Server _gedişatları"
+
+#: src/widget/connection_view/server_screen.rs:1321
+msgid "_Close Window"
+msgstr "Pəncərəni _bağla"
+
+#: src/widget/connection_view/server_screen.rs:1323
+msgid "_Close Connection"
+msgstr "_Bağlantını bağla"
+
+#: src/widget/connection_view/server_screen.rs:1340 src/widget/window.blp:278
+msgid "_New Window"
+msgstr "_Yeni pəncərə"
+
+#: src/widget/connection_view/server_screen.rs:1345 src/widget/window.blp:283
+msgid "_Preferences"
+msgstr "_Seçimlər"
+
+#: src/widget/connection_view/server_screen.rs:1349 src/widget/window.blp:288
+msgid "_Keyboard Shortcuts"
+msgstr "_Klaviatura qısayolları"
+
+#: src/widget/connection_view/server_screen.rs:1353 src/widget/window.blp:293
+msgid "_About Field Monitor"
+msgstr "Field Monitor _haqqında"
+
+#: src/widget/connection_view/server_screen.rs:1372
+#, rust-format
+msgid "Show Monitor {number}"
+msgstr "{number} monitorunu göstər"
+
+#: src/widget/connection_view/server_screen.rs:1383
+msgid "_Copy"
+msgstr "_Kopyala"
+
+#: src/widget/connection_view/server_screen.rs:1387
+msgid "_Paste"
+msgstr "_Yapışdır"
+
+#: src/widget/connection_view/server_screen.rs:1391
+msgid "Select _All"
+msgstr "_Hamısını seç"
+
+#: src/widget/connection_view/server_screen.rs:1400
+msgid "Zoom In"
+msgstr "Yaxınlaşdır"
+
+#: src/widget/connection_view/server_screen.rs:1404
+msgid "Zoom Out"
+msgstr "Uzaqlaşdır"
+
+#: src/widget/connection_view/server_screen.rs:1408
+msgid "Reset Zoom"
+msgstr "Miqyası sıfırla"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is a
+#. variable name.
+#: src/widget/connection_view/server_screen.rs:1462
+#, rust-format
+msgid "Press {keycombo} to ungrab the mouse and keyboard."
+msgstr "Siçanı və klaviaturanı buraxmaq üçün {keycombo} basın."
+
+#: src/widget/connection_view/server_screen.rs:1485
+msgid "Input released."
+msgstr "Giriş buraxıldı."
+
+#: src/widget/focus_grabber.rs:215
+msgid "Remote Server Screen"
+msgstr "Uzaq serverin ekranı"
+
+#: src/widget/focus_grabber.rs:216
+msgid "Press any key to grab input."
+msgstr "Girişi tutmaq üçün istənilən düyməni basın."
+
+#: src/widget/preferences.blp:12
+msgid "Preferences"
+msgstr "Seçimlər"
+
+#: src/widget/preferences.blp:15
+msgid "Behavior"
+msgstr "Davranış"
+
+#: src/widget/preferences.blp:18
+msgid "Open connections in new windows"
+msgstr "Bağlantıları yeni pəncərələrdə aç"
+
+#: src/widget/preferences.blp:23
+msgid "Appearance"
+msgstr "Görünüş"
+
+#: src/widget/preferences.blp:26 src/widget/preferences.rs:204
+msgid "Sharp window corners"
+msgstr "Kəskin pəncərə küncləri"
+
+#: src/widget/preferences.blp:46 src/widget/preferences.rs:234
+msgid "Header bars for active connections"
+msgstr "Aktiv bağlantılar üçün başlıq zolaqları"
+
+#: src/widget/preferences.blp:66
+msgid "Show ungrab key combination"
+msgstr "Buraxma düymə birləşməsini göstər"
+
+#: src/widget/preferences.blp:67
+msgid "Show a brief message indicating which key combination ungrabs the mouse and keyboard, every time input is grabbed from an active connection."
+msgstr "Aktiv bağlantı girişi hər dəfə tutanda siçanı və klaviaturanı hansı düymə birləşməsinin buraxdığını bildirən qısa mesaj göstər."
+
+#: src/widget/preferences.rs:180 src/widget/preferences.rs:207
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: src/widget/preferences.rs:181 src/widget/preferences.rs:208
+msgid "Always"
+msgstr "Həmişə"
+
+#: src/widget/preferences.rs:182 src/widget/preferences.rs:209
+msgid "Never"
+msgstr "Heç vaxt"
+
+#: src/widget/preferences.rs:190 src/widget/preferences.rs:237
+msgid "Default"
+msgstr "Standart"
+
+#: src/widget/preferences.rs:191 src/widget/preferences.rs:238
+msgid "Show Above"
+msgstr "Üstündə göstər"
+
+#: src/widget/preferences.rs:192 src/widget/preferences.rs:239
+msgid "Overlay and Hide"
+msgstr "Üzərinə qoy və gizlət"
+
+#: src/widget/preferences.rs:205
+msgid "Configure whether and when Field Monitor will use sharp, right-angle window corners instead of the default corner radius. This is useful to make sure the corners of connected screens are not cut off."
+msgstr "Field Monitor-un standart künc radiusu əvəzinə nə vaxt kəskin, düzbucaqlı pəncərə künclərindən istifadə edəcəyini tənzimləyin. Bu, qoşulmuş ekranların künclərinin kəsilməməsi üçün faydalıdır."
+
+#: src/widget/preferences.rs:207
+msgid "Use the default corner radius, but make window corners sharp whenever input is grabbed."
+msgstr "Standart künc radiusundan istifadə et, amma giriş tutulanda pəncərə künclərini kəskin et."
+
+#: src/widget/preferences.rs:208
+msgid "Always use sharp window corners."
+msgstr "Həmişə kəskin pəncərə künclərindən istifadə et."
+
+#: src/widget/preferences.rs:209
+msgid "Never use sharp window corners."
+msgstr "Heç vaxt kəskin pəncərə künclərindən istifadə etmə."
+
+#: src/widget/preferences.rs:235
+msgid "Change how the header bar is presented for active connection screens."
+msgstr "Aktiv bağlantı ekranlarında başlıq zolağının necə göstəriləcəyini dəyişin."
+
+#: src/widget/preferences.rs:237
+msgid "The header bar is shown above the connection screen. In fullscreen mode, the header bar is instead overlaid and hides whenever input is grabbed."
+msgstr "Başlıq zolağı bağlantı ekranının üstündə göstərilir. Tam ekran rejimində isə ekranın üzərinə qoyulur və giriş tutulanda gizlənir."
+
+#: src/widget/preferences.rs:238
+msgid "The header bar is always shown above the connection screen, even in fullscreen mode."
+msgstr "Başlıq zolağı tam ekran rejimində belə həmişə bağlantı ekranının üstündə göstərilir."
+
+#: src/widget/preferences.rs:239
+msgid "The header bar is always shown as an overlay on top of the connection screen; it is hidden whenever input is grabbed."
+msgstr "Başlıq zolağı həmişə bağlantı ekranının üzərinə qoyulur; giriş tutulanda gizlənir."
+
+#: src/widget/quick_connect_dialog.blp:20
+#, no-c-format
+msgid ""
+"Enter the URL of the server you want to connect to.\n"
+"Supported protocols are: RDP, SPICE, VNC.\n"
+"\n"
+"<b>Examples:</b>\n"
+"<i>rdp://full%20address=s:mypc:3389</i>\n"
+"<i>spice://server:15900</i>\n"
+"<i>spice://me@localhost:999?password=1234</i>\n"
+"<i>vnc://user@server?VncPassword=password123</i>"
+msgstr ""
+"Qoşulmaq istədiyiniz serverin URL-ini daxil edin.\n"
+"Dəstəklənən protokollar: RDP, SPICE, VNC.\n"
+"\n"
+"<b>Nümunələr:</b>\n"
+"<i>rdp://full%20address=s:mypc:3389</i>\n"
+"<i>spice://server:15900</i>\n"
+"<i>spice://me@localhost:999?password=1234</i>\n"
+"<i>vnc://user@server?VncPassword=password123</i>"
+
+#: src/widget/quick_connect_dialog.blp:23
+msgid "Connection URL"
+msgstr "Bağlantı URL-i"
+
+#: src/widget/quick_connect_dialog.blp:34
+msgid "Open File..."
+msgstr "Fayl aç…"
+
+#: src/widget/quick_connect_dialog.rs:94 src/widget/quick_connect_dialog.rs:156
+msgid "Failed to open"
+msgstr "Açmaq mümkün olmadı"
+
+#: src/widget/quick_connect_dialog.rs:97
+msgid "Field Monitor could not connect to the server using the specified file or URI"
+msgstr "Field Monitor göstərilən fayl və ya URI ilə serverə qoşula bilmədi"
+
+#: src/widget/quick_connect_dialog.rs:119
+msgid "Supported files"
+msgstr "Dəstəklənən fayllar"
+
+#: src/widget/quick_connect_dialog.rs:126
+msgid "RDP file"
+msgstr "RDP faylı"
+
+#: src/widget/quick_connect_dialog.rs:133
+msgid "Virt-Viewer file"
+msgstr "Virt-Viewer faylı"
+
+#: src/widget/quick_connect_dialog.rs:137
+msgid "Any file"
+msgstr "İstənilən fayl"
+
+#: src/widget/quick_connect_dialog.rs:145
+msgid "Open Connection from file..."
+msgstr "Bağlantını fayldan aç…"
+
+#: src/widget/quick_connect_dialog.rs:158
+msgid "Field Monitor was unable to open the provided file."
+msgstr "Field Monitor verilmiş faylı aça bilmədi."
+
+#: src/widget/update_connection_dialog.blp:33
+msgid "Save"
+msgstr "Saxla"
+
+#. XXX: These are here because (1) some of them we need in multiple places and (2) they are used inside
+#. glib::clone where they can't be picked up by gettext's scanner
+#: src/widget/usb_redir/mod.rs:23
+msgid "USB device connected"
+msgstr "USB cihazı qoşuldu"
+
+#: src/widget/usb_redir/mod.rs:25
+msgid "Failed to connect device"
+msgstr "Cihazı qoşmaq mümkün olmadı"
+
+#: src/widget/usb_redir/mod.rs:26
+msgid "USB device disconnected"
+msgstr "USB cihazı ayrıldı"
+
+#: src/widget/usb_redir/mod.rs:28
+msgid "Failed to disconnect device"
+msgstr "Cihazı ayırmaq mümkün olmadı"
+
+#: src/widget/usb_redir/mod.rs:29
+msgid "No devices available."
+msgstr "Əlçatan cihaz yoxdur."
+
+#: src/widget/usb_redir/settings.blp:23
+msgid "No devices connected."
+msgstr "Qoşulmuş cihaz yoxdur."
+
+#: src/widget/usb_redir/settings.blp:48
+msgid "Manage Devices..."
+msgstr "Cihazları idarə et…"
+
+#: src/widget/usb_redir/settings.rs:167 src/widget/usb_redir/settings_dialog.rs:213
+msgid "Disconnect"
+msgstr "Bağlantını kəs"
+
+#: src/widget/usb_redir/settings_dialog.blp:19
+msgid "Help"
+msgstr "Kömək"
+
+#: src/widget/usb_redir/settings_dialog.blp:31
+msgid "Devices"
+msgstr "Cihazlar"
+
+#: src/widget/usb_redir/settings_dialog.blp:45
+msgid "Show All Devices"
+msgstr "Bütün cihazları göstər"
+
+#: src/widget/usb_redir/settings_dialog.rs:164
+msgid "1 channel free"
+msgstr "1 kanal boşdur"
+
+#. Translators: {free} = number of free USB redirection channels
+#: src/widget/usb_redir/settings_dialog.rs:167
+#, rust-format
+msgid "{free} channels free"
+msgstr "{free} kanal boşdur"
+
+#: src/widget/usb_redir/settings_dialog.rs:201
+msgid "This device can not be connected; you might be missing permissions."
+msgstr "Bu cihaz qoşula bilmir; icazələriniz çatışmaya bilər."
+
+#: src/widget/usb_redir/settings_dialog.rs:401
+msgid ""
+"This dialog allows you to share USB devices with the remote server or virtual machine.\n"
+"\n"
+"The number of devices that can be shared may be limited by the remote server.\n"
+"\n"
+"The list hides some devices (USB hubs, etc.) by default. Use the toggle button to show all devices, but note that USB hubs can not be properly shared with remote servers.\n"
+"\n"
+"To share a device, your user account may need read and write permissions on the raw device. Consult your distribution documentation for more information."
+msgstr ""
+"Bu pəncərə USB cihazlarını uzaq server və ya virtual maşınla paylaşmağa imkan verir.\n"
+"\n"
+"Paylaşıla bilən cihazların sayı uzaq server tərəfindən məhdudlaşdırıla bilər.\n"
+"\n"
+"Siyahı standart olaraq bəzi cihazları (USB qovşaqları və s.) gizlədir. Bütün cihazları göstərmək üçün açar düyməsindən istifadə edin, amma nəzərə alın ki, USB qovşaqları uzaq serverlərlə düzgün paylaşıla bilmir.\n"
+"\n"
+"Cihazı paylaşmaq üçün istifadəçi hesabınızın xam cihazda oxuma və yazma icazələri olmalı ola bilər. Ətraflı məlumat üçün distributivinizin sənədlərinə baxın."
+
+#: src/widget/window.blp:37 src/widget/window.blp:41
+msgid "About Field Monitor"
+msgstr "Field Monitor haqqında"
+
+#: src/widget/window.blp:68
+msgid "Connect to your virtual machines and remote servers."
+msgstr "Virtual maşınlarınıza və uzaq serverlərə qoşulun."
+
+#: src/widget/window.blp:81 src/widget/window.blp:189
+msgid "Add Connection"
+msgstr "Bağlantı əlavə et"
+
+#: src/widget/window.blp:139
+msgid "Main menu"
+msgstr "Əsas menyu"
+
+#: src/widget/window.blp:271
+msgid "_Reload Connections"
+msgstr "Bağlantıları _yenidən yüklə"
+
+#: src/widget/window.rs:334
+msgid "Close Connection?"
+msgstr "Bağlantı bağlansın?"
+
+#: src/widget/window.rs:336
+msgid "Closing the connection will disconnect from the remote server."
+msgstr "Bağlantını bağlasanız, uzaq serverlə əlaqə kəsiləcək."
+
+#: src/widget/window.rs:527
+msgid "Showing active connection"
+msgstr "Aktiv bağlantı göstərilir"
+
+#. Translators: Do NOT translate the content between '{' and '}', this is
+#. a variable name.
+#: src/widget/window.rs:532
+#, rust-format
+msgid "Showing connection: {title}"
+msgstr "Bağlantı göstərilir: {title}"
+
+#: src/widget/window.rs:537
+msgid "Showing connection list"
+msgstr "Bağlantı siyahısı göstərilir"
